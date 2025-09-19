@@ -1,17 +1,7 @@
-# OS
+﻿node_modules/
+dist/
+build/
 .DS_Store
 Thumbs.db
-
-# Python server helper
-__pycache__/
-*.pyc
-
-# Node (if added later)
-node_modules/
-
-# Logs
+.env
 *.log
-
-# IDE
-.vscode/
-.idea/
