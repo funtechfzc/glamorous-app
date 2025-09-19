@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamorous - Cart</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script> window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+    <style>
+        ::-webkit-scrollbar { display: none;}
+        .playfair { font-family: 'Playfair Display', serif; }
+        .inter { font-family: 'Inter', sans-serif; }
+        .glow-rose { box-shadow: 0 0 20px rgba(233, 30, 99, 0.3); }
+        .glow-gold { box-shadow: 0 0 15px rgba(201, 162, 39, 0.2); }
+    </style>
+    <script>tailwind.config = {
+      theme: { extend: { colors: { charcoal:'#121212', gold:'#C9A227', rose:'#E91E63', plum:'#8E24AA', snow:'#FFFAFA' } } }
+    };</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap">
+</head>
+<body class="bg-charcoal text-white inter">
+    <!-- Header -->
+    <header id="header" class="flex items-center justify-between p-4 bg-charcoal border-b border-gray-800">
+        <button id="back-btn" class="w-10 h-10 flex items-center justify-center">
+            <i class="fas fa-arrow-left text-rose text-xl"></i>
+        </button>
+        <h1 class="playfair text-2xl font-bold text-rose">My Cart</h1>
+        <button class="w-10 h-10 flex items-center justify-center">
+            <i class="fas fa-user text-rose text-xl"></i>
+        </button>
+    </header>
+
+    <!-- Cart Items -->
+    <main id="main-cart" class="pb-80">
+        <div id="cart-items" class="p-4 space-y-4">
+            <!-- Cart Item 1 -->
+            <div id="cart-item-1" class="bg-gray-900 rounded-lg p-4">
+                <div class="flex items-start space-x-4">
+                    <img class="w-16 h-16 rounded-lg object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/133f39b8e0-6bbbc38ebed1b22b630d.png" alt="luxury skincare serum bottle product photography">
+                    <div class="flex-1">
+                        <h3 class="font-semibold text-white mb-1">Radiance Serum</h3>
+                        <p class="text-gray-400 text-sm mb-3">Anti-aging formula</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-3">
+                                <button class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-minus text-white text-xs"></i>
+                                </button>
+                                <span class="text-white font-medium">1</span>
+                                <button class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-plus text-white text-xs"></i>
+                                </button>
+                            </div>
+                            <button class="text-plum">
+                                <i class="fas fa-trash text-sm"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-gold font-bold text-lg">PKR 89</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="h-px bg-plum opacity-30"></div>
+
+            <!-- Cart Item 2 -->
+            <div id="cart-item-2" class="bg-gray-900 rounded-lg p-4">
+                <div class="flex items-start space-x-4">
+                    <img class="w-16 h-16 rounded-lg object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/1b72634771-af8c26195b36baa3c7c5.png" alt="elegant silk dress fashion photography">
+                    <div class="flex-1">
+                        <h3 class="font-semibold text-white mb-1">Silk Evening Dress</h3>
+                        <p class="text-gray-400 text-sm mb-3">Size M, Midnight Blue</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-3">
+                                <button class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-minus text-white text-xs"></i>
+                                </button>
+                                <span class="text-white font-medium">1</span>
+                                <button class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-plus text-white text-xs"></i>
+                                </button>
+                            </div>
+                            <button class="text-plum">
+                                <i class="fas fa-trash text-sm"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-gold font-bold text-lg">PKR 249</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="h-px bg-plum opacity-30"></div>
+
+            <!-- Cart Item 3 -->
+            <div id="cart-item-3" class="bg-gray-900 rounded-lg p-4">
+                <div class="flex items-start space-x-4">
+                    <img class="w-16 h-16 rounded-lg object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/8fd95e20d6-31b239e2d06467bf5abd.png" alt="luxury lipstick cosmetic product photography">
+                    <div class="flex-1">
+                        <h3 class="font-semibold text-white mb-1">Matte Lipstick</h3>
+                        <p class="text-gray-400 text-sm mb-3">Shade: Ruby Red</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-3">
+                                <button class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-minus text-white text-xs"></i>
+                                </button>
+                                <span class="text-white font-medium">2</span>
+                                <button class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-plus text-white text-xs"></i>
+                                </button>
+                            </div>
+                            <button class="text-plum">
+                                <i class="fas fa-trash text-sm"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-gold font-bold text-lg">PKR 35</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Summary Section -->
+    <div id="summary-section" class="fixed bottom-16 left-0 right-0 bg-gray-900 border-t border-gray-700 p-4">
+        <!-- Promo Code -->
+        <div id="promo-section" class="mb-4">
+            <button id="promo-toggle" class="text-snow text-sm underline mb-2">Apply Promo Code</button>
+            <div id="promo-field" class="hidden flex space-x-2">
+                <input type="text" placeholder="Enter code" class="flex-1 bg-gray-800 border border-rose rounded-lg px-3 py-2 text-white text-sm">
+                <button class="bg-gold text-black font-semibold px-4 py-2 rounded-lg text-sm">Apply</button>
+            </div>
+        </div>
+
+        <!-- Summary -->
+        <div id="order-summary" class="space-y-2 mb-4">
+            <div class="flex justify-between text-gray-400 text-sm"><span>Subtotal</span><span>PKR 373</span></div>
+            <div class="flex justify-between text-gray-400 text-sm"><span>Delivery</span><span>PKR 15</span></div>
+            <div class="flex justify-between text-gray-400 text-sm"><span>Discount</span><span class="text-green-400">-PKR 20</span></div>
+            <div class="h-px bg-gray-700 my-2"></div>
+            <div class="flex justify-between text-gold font-bold text-lg"><span>Total</span><span>PKR 368</span></div>
+        </div>
+
+        <!-- Checkout Button -->
+        <button id="checkout-btn" class="w-full bg-rose text-white font-bold py-4 rounded-lg text-lg glow-rose mb-3">Checkout</button>
+
+        <!-- Continue Shopping -->
+        <button id="continue-shopping" class="w-full text-snow text-center text-sm underline">Continue Shopping</button>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav id="bottom-nav" class="fixed bottom-0 left-0 right-0 bg-gray-900 border-t border-gray-700">
+        <div class="flex justify-around py-3">
+            <button id="nav-home" class="flex flex-col items-center space-y-1"><i class="fas fa-home text-gray-400 text-lg"></i><span class="text-xs text-gray-400">Home</span></button>
+            <button id="nav-salon" class="flex flex-col items-center space-y-1"><i class="fas fa-cut text-gray-400 text-lg"></i><span class="text-xs text-gray-400">Salon</span></button>
+            <button id="nav-clothing" class="flex flex-col items-center space-y-1"><i class="fas fa-tshirt text-gray-400 text-lg"></i><span class="text-xs text-gray-400">Clothing</span></button>
+            <button class="flex flex-col items-center space-y-1"><i class="fas fa-shopping-cart text-rose text-lg"></i><span class="text-xs text-rose">Cart</span></button>
+            <button id="nav-profile" class="flex flex-col items-center space-y-1"><i class="fas fa-user text-gray-400 text-lg"></i><span class="text-xs text-gray-400">Profile</span></button>
+        </div>
+    </nav>
+
+    <script>
+      document.getElementById('promo-toggle').addEventListener('click', function(){ document.getElementById('promo-field').classList.toggle('hidden'); });
+      document.getElementById('checkout-btn').addEventListener('click', () => { window.location.href = 'checkout.html'; });
+      document.getElementById('continue-shopping').addEventListener('click', () => { window.location.href = 'clothing.html'; });
+      document.getElementById('back-btn').addEventListener('click', () => { window.location.href = 'product.html'; });
+      // bottom nav
+      document.getElementById('nav-home').addEventListener('click', () => { window.location.href = 'home.html'; });
+      document.getElementById('nav-salon').addEventListener('click', () => { window.location.href = 'salon.html'; });
+      document.getElementById('nav-clothing').addEventListener('click', () => { window.location.href = 'clothing.html'; });
+      document.getElementById('nav-profile').addEventListener('click', () => { alert('Profile coming soon'); });
+    </script>
+
+</body></html>

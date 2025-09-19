@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamorous - Order Success</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script> window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+    <script>tailwind.config = {
+  theme: { extend: { colors: { charcoal:'#121212', snow:'#FAFAFA', gold:'#C9A227', rose:'#E91E63', plum:'#8E24AA' }, fontFamily: { playfair:["Playfair Display","serif"], inter:["Inter","sans-serif"] } } }
+};</script>
+    <style>
+        ::-webkit-scrollbar { display: none; }
+        .pulse-animation { animation: pulse-glow 2s infinite; }
+        @keyframes pulse-glow { 0%{ transform: scale(1); opacity: 1;} 50%{ transform: scale(1.05); opacity: .8;} 100%{ transform: scale(1); opacity: 1;} }
+        .checkmark-animation { animation: checkmark-draw 1s ease-in-out; }
+        @keyframes checkmark-draw { 0%{ stroke-dasharray: 0 100;} 100%{ stroke-dasharray: 100 0;} }
+    </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap">
+</head>
+<body class="bg-charcoal text-snow font-custom">
+
+    <main id="order-success-main" class="min-h-screen pb-20">
+        
+        <section id="success-hero" class="pt-16 pb-8 text-center px-6">
+            <div id="success-animation" class="mb-8 flex justify-center">
+                <div class="relative">
+                    <div class="w-24 h-24 rounded-full border-4 border-rose pulse-animation flex items-center justify-center bg-gradient-to-br from-rose/20 to-rose/10">
+                        <svg class="w-12 h-12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="checkmark-animation" d="M20 6L9 17L4 12" stroke="#C9A227" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+                        </svg>
+                    </div>
+                    <div class="absolute -inset-2 rounded-full bg-gradient-to-r from-gold/30 to-rose/30 blur-lg opacity-50 pulse-animation"></div>
+                </div>
+            </div>
+            
+            <h1 id="success-heading" class="font-playfair text-3xl font-bold text-gold mb-4">Order Placed Successfully!</h1>
+            
+            <p id="success-subtext" class="text-snow/80 text-base leading-relaxed max-w-sm mx-auto">Thank you for shopping with Glamorous. Your order is being processed.</p>
+        </section>
+
+        <section id="order-summary-section" class="px-6 mb-8">
+            <div id="order-summary-card" class="bg-white rounded-2xl p-6 shadow-xl">
+                <div id="order-id" class="mb-6">
+                    <p class="text-gold font-semibold text-lg">Order ID: #GL2024001</p>
+                </div>
+                
+                <div id="order-items" class="space-y-4 mb-6">
+                    <div class="flex items-center space-x-4">
+                        <img class="w-16 h-16 rounded-lg object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/67d061ca7d-1cf66a515b03188a1115.png" alt="elegant black evening dress on white background luxury fashion">
+                        <div class="flex-1">
+                            <h3 class="text-gray-900 font-medium text-sm">Elegant Evening Dress</h3>
+                            <p class="text-gray-500 text-xs">Size: M | Qty: 1</p>
+                        </div>
+                        <p class="text-gray-900 font-semibold">PKR 299</p>
+                    </div>
+                    
+                    <div class="flex items-center space-x-4">
+                        <img class="w-16 h-16 rounded-lg object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/624b13f7ed-b60bb6a78e2032df903f.png" alt="gold statement earrings luxury jewelry on white background">
+                        <div class="flex-1">
+                            <h3 class="text-gray-900 font-medium text-sm">Gold Statement Earrings</h3>
+                            <p class="text-gray-500 text-xs">Qty: 1</p>
+                        </div>
+                        <p class="text-gray-900 font-semibold">PKR 149</p>
+                    </div>
+                </div>
+                
+                <div id="order-total" class="border-t pt-4 mb-4">
+                    <div class="flex justify-between items-center mb-2"><span class="text-gray-600">Subtotal</span><span class="text-gray-900">PKR 448</span></div>
+                    <div class="flex justify-between items-center mb-2"><span class="text-gray-600">Shipping</span><span class="text-gray-900">PKR 15</span></div>
+                    <div class="flex justify-between items-center text-lg font-bold"><span class="text-gold">Total</span><span class="text-gold">PKR 463</span></div>
+                </div>
+                
+                <div id="delivery-info" class="bg-gray-50 rounded-lg p-3">
+                    <p class="text-plum font-medium text-sm"><i class="fa-solid fa-truck mr-2"></i>Estimated Delivery: 2–4 days</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="action-buttons" class="px-6 mb-8 space-y-4">
+            <button id="track-order-btn" class="w-full bg-rose text-white font-bold py-4 rounded-2xl text-lg transition-all duration-300 hover:bg-rose/90 shadow-lg">Track My Order</button>
+            
+            <button id="continue-shopping-btn" class="w-full border-2 border-gold text-gold font-semibold py-4 rounded-2xl text-lg bg-transparent transition-all duration-300 hover:bg-gold hover:text-charcoal">Continue Shopping</button>
+        </section>
+
+        <section id="footer-section" class="px-6 text-center">
+            <div id="brand-footer" class="flex flex-col items-center space-y-3">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-gradient-to-br from-gold to-rose rounded-full flex items-center justify-center">
+                        <i class="fa-solid fa-gem text-white text-sm"></i>
+                    </div>
+                    <span class="text-gray-400 font-playfair text-lg font-semibold">Glamorous</span>
+                </div>
+                <p class="text-gray-500 text-sm italic">Style you wear. Style you become.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <nav id="bottom-navigation" class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 px-4 py-2">
+        <div class="flex justify-around items-center">
+            <div id="nav-home" class="flex flex-col items-center space-y-1 py-2"><i class="fa-solid fa-house text-gray-400 text-lg"></i><span class="text-gray-400 text-xs">Home</span></div>
+            <div id="nav-salon" class="flex flex-col items-center space-y-1 py-2"><i class="fa-solid fa-scissors text-gray-400 text-lg"></i><span class="text-gray-400 text-xs">Salon</span></div>
+            <div id="nav-clothing" class="flex flex-col items-center space-y-1 py-2"><i class="fa-solid fa-shirt text-gray-400 text-lg"></i><span class="text-gray-400 text-xs">Clothing</span></div>
+            <div id="nav-cart" class="flex flex-col items-center space-y-1 py-2"><i class="fa-solid fa-shopping-cart text-gray-400 text-lg"></i><span class="text-gray-400 text-xs">Cart</span></div>
+            <div id="nav-profile" class="flex flex-col items-center space-y-1 py-2"><i class="fa-solid fa-user text-rose text-lg"></i><span class="text-rose text-xs font-medium">Profile</span></div>
+        </div>
+    </nav>
+
+    <script>
+      document.getElementById('continue-shopping-btn').addEventListener('click', () => { window.location.href = 'clothing.html'; });
+      document.getElementById('track-order-btn').addEventListener('click', () => { window.location.href = 'orders.html'; });
+      // bottom nav
+      document.getElementById('nav-home').addEventListener('click', () => { window.location.href = 'home.html'; });
+      document.getElementById('nav-salon').addEventListener('click', () => { window.location.href = 'salon.html'; });
+      document.getElementById('nav-clothing').addEventListener('click', () => { window.location.href = 'clothing.html'; });
+      document.getElementById('nav-cart').addEventListener('click', () => { window.location.href = 'cart.html'; });
+      document.getElementById('nav-profile').addEventListener('click', () => { window.location.href = 'profile.html'; });
+    </script>
+
+</body></html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamorous - Clothing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script> window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+    <style>
+        ::-webkit-scrollbar { display: none;}
+        body { -webkit-overflow-scrolling: touch; }
+        .gradient-glow {
+            background: linear-gradient(135deg, #E91E63 0%, #C9A227 100%);
+            padding: 2px;
+            border-radius: 16px;
+        }
+        .gradient-glow-inner {
+            border-radius: 14px;
+            height: 100%;
+            width: 100%;
+        }
+    </style>
+    <script>tailwind.config = {
+  "theme": {
+    "extend": {
+      "fontFamily": {
+        "playfair": [
+          "Playfair Display",
+          "serif"
+        ],
+        "inter": [
+          "Inter",
+          "sans-serif"
+        ]
+      },
+      "colors": {
+        "deep-charcoal": "#121212",
+        "gold": "#C9A227",
+        "rose-magenta": "#E91E63",
+        "plum": "#8E24AA"
+      }
+    }
+  }
+};</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"><style>
+      body { font-family: 'Inter', sans-serif !important; }
+      .fa, .fas, .far, .fal, .fab { font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands" !important; }
+</style></head>
+<body class="bg-deep-charcoal text-white overflow-x-hidden font-custom">
+
+    <div id="mobile-container" class="max-w-sm mx-auto bg-deep-charcoal min-h-screen">
+        
+        <header id="header" class="flex items-center justify-between p-4 pt-12 pb-6">
+            <button id="back-btn" class="w-10 h-10 flex items-center justify-center">
+                <i class="fa-solid fa-arrow-left text-white text-lg"></i>
+            </button>
+            <h1 class="text-gold font-playfair text-xl font-semibold">Clothing</h1>
+            <div class="flex items-center space-x-4">
+                <button id="cart-icon" class="w-10 h-10 flex items-center justify-center relative">
+                    <i class="fa-solid fa-shopping-cart text-white text-lg"></i>
+                    <span class="absolute -top-1 -right-1 w-5 h-5 bg-rose-magenta rounded-full flex items-center justify-center text-xs font-medium">2</span>
+                </button>
+                <button id="profile-icon" class="w-10 h-10 flex items-center justify-center">
+                    <i class="fa-solid fa-user text-white text-lg"></i>
+                </button>
+            </div>
+        </header>
+
+        <main id="main-content" class="px-4 pb-24">
+            
+            <section id="hero-banner" class="mb-6">
+                <div class="relative rounded-2xl overflow-hidden h-40 bg-gradient-to-r from-rose-magenta to-gold">
+                    <img class="absolute inset-0 w-full h-full object-cover opacity-80" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/afa4758958-c562f0022a84da419063.png" alt="festive fashion collection launch banner with elegant models wearing traditional Indian clothing, luxury boutique style">
+                    <div class="absolute inset-0 bg-gradient-to-r from-black/40 to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 text-white">
+                        <h2 class="font-playfair text-lg font-semibold mb-1">Festive Collection</h2>
+                        <p class="text-sm opacity-90">Launch Special</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="category-grid" class="mb-8">
+                <div class="grid grid-cols-2 gap-4">
+                    
+                    <div class="gradient-glow">
+                        <div id="cat-women" class="gradient-glow-inner bg-rose-magenta p-6 flex flex-col items-center justify-center h-36 cursor-pointer">
+                            <i class="fa-solid fa-user-dress text-white text-3xl mb-3"></i>
+                            <h3 class="text-white font-medium text-lg">Women</h3>
+                        </div>
+                    </div>
+
+                    <div class="gradient-glow">
+                        <div class="gradient-glow-inner bg-gold p-6 flex flex-col items-center justify-center h-36">
+                            <i class="fa-solid fa-shirt text-plum text-3xl mb-3"></i>
+                            <h3 class="text-plum font-medium text-lg">Men</h3>
+                        </div>
+                    </div>
+
+                    <div class="gradient-glow">
+                        <div class="gradient-glow-inner bg-plum p-6 flex flex-col items-center justify-center h-36">
+                            <i class="fa-solid fa-child text-white text-3xl mb-3"></i>
+                            <h3 class="text-white font-medium text-lg">Kids</h3>
+                        </div>
+                    </div>
+
+                    <div class="gradient-glow">
+                        <div class="gradient-glow-inner bg-white p-6 flex flex-col items-center justify-center h-36">
+                            <i class="fa-solid fa-bag-shopping text-rose-magenta text-3xl mb-3"></i>
+                            <h3 class="text-rose-magenta font-medium text-lg">Accessories</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="featured-looks" class="mb-6">
+                <h3 class="text-white font-playfair text-lg font-semibold mb-4">Featured Looks</h3>
+                <div class="flex space-x-4 overflow-x-auto pb-2">
+                    
+                    <div class="flex-shrink-0 w-32">
+                        <div class="bg-gray-800 rounded-xl overflow-hidden mb-2">
+                            <img class="w-full h-32 object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/b8ae5bc236-1150ea37aa851471f2df.png" alt="elegant Indian kurta set for men, fashion product photography">
+                        </div>
+                        <p class="text-gold text-sm font-medium">PKR 2,499</p>
+                    </div>
+
+                    <div class="flex-shrink-0 w-32">
+                        <div class="bg-gray-800 rounded-xl overflow-hidden mb-2">
+                            <img class="w-full h-32 object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/d9cb2fa5ed-7cb6a46612bfe887213b.png" alt="beautiful Indian saree with embroidery, fashion product photography">
+                        </div>
+                        <p class="text-gold text-sm font-medium">PKR 4,999</p>
+                    </div>
+
+                    <div class="flex-shrink-0 w-32">
+                        <div class="bg-gray-800 rounded-xl overflow-hidden mb-2">
+                            <img class="w-full h-32 object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/d63a31898d-649124a32baf7c587250.png" alt="stylish kids ethnic wear, fashion product photography">
+                        </div>
+                        <p class="text-gold text-sm font-medium">PKR 1,299</p>
+                    </div>
+
+                    <div class="flex-shrink-0 w-32">
+                        <div class="bg-gray-800 rounded-xl overflow-hidden mb-2">
+                            <img class="w-full h-32 object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/b811cf269a-007d94042cdbfd59da57.png" alt="luxury handbag accessory, fashion product photography">
+                        </div>
+                        <p class="text-gold text-sm font-medium">PKR 3,299</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <nav id="bottom-navigation" class="fixed bottom-0 left-1/2 transform -translate-x-1/2 w-full max-w-sm bg-gray-900 border-t border-gray-700">
+            <div class="flex items-center justify-around py-3">
+                <button id="nav-home" class="flex flex-col items-center space-y-1 opacity-60">
+                    <i class="fa-solid fa-home text-lg"></i>
+                    <span class="text-xs">Home</span>
+                </button>
+                <button id="nav-salon" class="flex flex-col items-center space-y-1 opacity-60">
+                    <i class="fa-solid fa-cut text-lg"></i>
+                    <span class="text-xs">Salon</span>
+                </button>
+                <button id="nav-clothing" class="flex flex-col items-center space-y-1 text-gold">
+                    <i class="fa-solid fa-tshirt text-lg"></i>
+                    <span class="text-xs">Clothing</span>
+                </button>
+                <button id="nav-cart" class="flex flex-col items-center space-y-1 opacity-60">
+                    <i class="fa-solid fa-shopping-cart text-lg"></i>
+                    <span class="text-xs">Cart</span>
+                </button>
+                <button id="nav-profile" class="flex flex-col items-center space-y-1 opacity-60">
+                    <i class="fa-solid fa-user text-lg"></i>
+                    <span class="text-xs">Profile</span>
+                </button>
+            </div>
+        </nav>
+    </div>
+
+    <script>
+      document.getElementById('back-btn').addEventListener('click', () => { window.location.href = 'home.html'; });
+      document.getElementById('cat-women').addEventListener('click', () => { window.location.href = 'womens-pret.html'; });
+      document.getElementById('nav-home').addEventListener('click', () => { window.location.href = 'home.html'; });
+      document.getElementById('nav-salon').addEventListener('click', () => { window.location.href = 'salon.html'; });
+      document.getElementById('nav-clothing').addEventListener('click', () => { window.location.href = 'clothing.html'; });
+      document.getElementById('nav-cart').addEventListener('click', () => { window.location.href = 'cart.html'; });
+      document.getElementById('nav-profile').addEventListener('click', () => { window.location.href = 'profile.html'; });
+      document.getElementById('cart-icon').addEventListener('click', () => { window.location.href = 'cart.html'; });
+      document.getElementById('profile-icon').addEventListener('click', () => { window.location.href = 'profile.html'; });
+    </script>
+
+</body></html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamorous - Sign In</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script> window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+    <style>
+        ::-webkit-scrollbar { display: none;}
+        .slide-up {
+            animation: slideUp 0.8s ease-out forwards;
+            transform: translateY(100%);
+        }
+        @keyframes slideUp {
+            to { transform: translateY(0); }
+        }
+    </style>
+    <script>tailwind.config = {
+  "theme": {
+    "extend": {
+      "fontFamily": {
+        "playfair": [
+          "Playfair Display",
+          "serif"
+        ],
+        "inter": [
+          "Inter",
+          "sans-serif"
+        ]
+      },
+      "colors": {
+        "charcoal": "#121212",
+        "rose-magenta": "#E91E63",
+        "snow-white": "#FAFAFA",
+        "gold": "#C9A227",
+        "plum": "#8E4EC6"
+      }
+    }
+  }
+};</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap"><style>
+      body {
+        font-family: 'Inter', sans-serif !important;
+      }
+      
+      /* Preserve Font Awesome icons */
+      .fa, .fas, .far, .fal, .fab {
+        font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands" !important;
+      }
+    </style><style>
+  .highlighted-section {
+    outline: 2px solid #3F20FB;
+    background-color: rgba(63, 32, 251, 0.1);
+  }
+
+  .edit-button {
+    position: absolute;
+    z-index: 1000;
+  }
+
+  ::-webkit-scrollbar {
+    display: none;
+  }
+
+  html, body {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  </style></head>
+<body class="bg-charcoal min-h-screen overflow-hidden font-custom">
+    
+    <div id="language-toggle" class="absolute top-8 right-6 z-10">
+        <div class="flex items-center space-x-2 text-sm">
+            <span class="text-snow-white font-medium">EN</span>
+            <div class="w-8 h-4 bg-gray-600 rounded-full relative cursor-pointer">
+                <div class="w-3 h-3 bg-white rounded-full absolute top-0.5 left-0.5 transition-transform duration-200"></div>
+            </div>
+            <span class="text-gray-400">اردو</span>
+        </div>
+    </div>
+
+    <div id="main-container" class="h-screen flex flex-col">
+        
+        <div id="header-section" class="flex-1 flex items-center justify-center px-6">
+            <div class="text-center">
+                <div class="mb-8">
+                    <div class="w-20 h-20 bg-gradient-to-br from-rose-magenta to-plum rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <i class="fa-solid fa-scissors text-white text-2xl"></i>
+                    </div>
+                </div>
+                
+                <h1 class="font-playfair text-4xl font-bold text-rose-magenta mb-3">
+                    Sign In to Glamorous
+                </h1>
+                <p class="text-snow-white text-base font-inter leading-relaxed opacity-90">
+                    Book appointments or shop clothing with your account.
+                </p>
+            </div>
+        </div>
+
+        <div id="form-section" class="slide-up bg-charcoal px-6 pb-8">
+            
+            <div id="input-container" class="mb-8">
+                <div class="relative mb-6">
+                    <input type="text" placeholder="Phone Number / Email" class="w-full px-4 py-4 bg-white rounded-2xl text-gray-800 font-inter font-medium text-base shadow-lg focus:outline-none focus:ring-2 focus:ring-rose-magenta focus:ring-opacity-50 transition-all duration-200">
+                    <i class="fa-solid fa-envelope absolute right-4 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                </div>
+            </div>
+
+            <div id="continue-button" class="mb-8">
+                <button id="continue-btn" class="w-full bg-gold text-charcoal py-4 rounded-2xl font-inter font-bold text-lg shadow-lg hover:bg-yellow-500 transition-all duration-200 active:scale-98">
+                    Continue
+                </button>
+            </div>
+
+            <div id="separator" class="mb-8">
+                <div class="flex items-center">
+                    <div class="flex-1 h-px bg-gray-600"></div>
+                    <span class="px-4 text-gray-400 font-inter text-sm">or</span>
+                    <div class="flex-1 h-px bg-gray-600"></div>
+                </div>
+            </div>
+
+            <div id="social-login" class="mb-8">
+                <div class="flex justify-center space-x-4">
+                    <button class="w-14 h-14 bg-white rounded-full border border-plum border-opacity-30 flex items-center justify-center shadow-md hover:shadow-lg transition-all duration-200">
+                        <i class="fa-brands fa-google text-red-500 text-xl"></i>
+                    </button>
+                    <button class="w-14 h-14 bg-white rounded-full border border-plum border-opacity-30 flex items-center justify-center shadow-md hover:shadow-lg transition-all duration-200">
+                        <i class="fa-brands fa-facebook text-blue-600 text-xl"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div id="footer-links" class="text-center space-y-4">
+                <p class="font-inter text-sm">
+                    <span class="text-snow-white">Don't have an account? </span>
+                    <span id="link-signup" class="text-rose-magenta font-medium cursor-pointer hover:underline">Sign Up</span>
+                </p>
+                <p id="link-forgot" class="font-inter text-sm text-plum cursor-pointer hover:underline">
+                    Forgot Password?
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate form in
+            setTimeout(() => {
+                document.getElementById('form-section').classList.add('slide-up');
+            }, 300);
+
+            const continueBtn = document.getElementById('continue-btn');
+            const input = document.querySelector('#input-container input');
+
+            // Continue button navigation
+            continueBtn.addEventListener('click', function() {
+                this.style.transform = 'scale(0.98)';
+                setTimeout(() => {
+                    this.style.transform = 'scale(1)';
+                    window.location.href = 'home.html';
+                }, 120);
+            });
+
+            // Enter key submits
+            input.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter') {
+                    continueBtn.click();
+                }
+            });
+
+            // Auth links
+            const linkSignup = document.getElementById('link-signup');
+            if (linkSignup) linkSignup.addEventListener('click', ()=> { window.location.href = 'signup.html'; });
+            const linkForgot = document.getElementById('link-forgot');
+            if (linkForgot) linkForgot.addEventListener('click', ()=> { window.location.href = 'forgot.html'; });
+        });
+    </script>
+
+
+</body></html>

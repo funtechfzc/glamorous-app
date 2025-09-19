@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Python server helper
+__pycache__/
+*.pyc
+
+# Node (if added later)
+node_modules/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/

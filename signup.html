@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glamorous - Sign Up</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{charcoal:'#121212',rose:'#E91E63',gold:'#C9A227',plum:'#8E4EC6'},fontFamily:{playfair:['Playfair Display','serif'],inter:['Inter','sans-serif']}}}};</script>
+  <script>window.FontAwesomeConfig={autoReplaceSvg:'nest'};</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <style>::-webkit-scrollbar{display:none}</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+</head>
+<body class="bg-charcoal text-white">
+  <header class="px-4 py-4 flex items-center justify-between">
+    <button id="back-btn" class="p-2"><i class="fa-solid fa-arrow-left"></i></button>
+    <h1 class="text-lg font-playfair text-rose">Create Account</h1>
+    <span class="w-6"></span>
+  </header>
+
+  <main class="px-4 pb-24">
+    <div class="space-y-4">
+      <input type="text" placeholder="Full Name" class="w-full bg-white rounded-2xl text-gray-800 px-4 py-3">
+      <input type="email" placeholder="Email" class="w-full bg-white rounded-2xl text-gray-800 px-4 py-3">
+      <input type="tel" placeholder="Phone" class="w-full bg-white rounded-2xl text-gray-800 px-4 py-3">
+      <input type="password" placeholder="Password" class="w-full bg-white rounded-2xl text-gray-800 px-4 py-3">
+      <button id="signup-btn" class="w-full bg-rose py-3 rounded-2xl font-semibold">Sign Up</button>
+    </div>
+
+    <p class="text-sm text-gray-400 mt-4">Already have an account? <a href="signin.html" class="text-rose underline">Sign In</a></p>
+  </main>
+
+  <script>
+    document.getElementById('back-btn').addEventListener('click',()=>{history.back()});
+    document.getElementById('signup-btn').addEventListener('click',()=>{location.href='home.html'});
+  </script>
+</body></html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamorous - Checkout</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script> window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+    <script>tailwind.config = {
+  "theme": {"extend": {"fontFamily": {"playfair":["Playfair Display","serif"],"inter":["Inter","sans-serif"]},"colors": {"charcoal": "#121212","gold": "#C9A227","rose": "#E91E63","plum": "#8E4EC6"}}}
+};</script>
+    <style>::-webkit-scrollbar { display: none;}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap">
+</head>
+<body class="bg-charcoal text-white font-custom">
+
+    <!-- Header -->
+    <header id="header" class="bg-charcoal px-4 py-4 flex items-center justify-between border-b border-gray-800">
+        <button id="back-btn" class="text-gold text-xl">
+            <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <h1 class="text-gold text-xl font-playfair font-semibold">Checkout</h1>
+        <button id="header-cart" class="text-gold text-xl relative">
+            <i class="fa-solid fa-shopping-cart"></i>
+            <span class="absolute -top-2 -right-2 bg-rose text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+        </button>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="px-4 py-6 pb-32">
+        
+        <!-- Address Section -->
+        <section id="address-section" class="mb-6">
+            <div class="bg-white rounded-lg p-4">
+                <h2 class="text-rose text-lg font-semibold mb-3">Delivery Address</h2>
+                <div class="bg-charcoal rounded-lg p-4 mb-3">
+                    <div class="text-white">
+                        <p class="font-semibold">Sarah Johnson</p>
+                        <p class="text-sm text-gray-300">+1 (555) 123-4567</p>
+                        <p class="text-sm mt-1">1234 Fashion Avenue, Suite 567<br>Beverly Hills, CA 90210</p>
+                    </div>
+                </div>
+                <button id="change-address" class="text-plum text-sm underline font-medium">Change / Add New Address</button>
+            </div>
+        </section>
+
+        <!-- Order Summary Section -->
+        <section id="order-summary" class="mb-6">
+            <div class="bg-white rounded-lg p-4">
+                <h2 class="text-rose text-lg font-semibold mb-4">Order Summary</h2>
+                
+                <!-- Product Items -->
+                <div class="space-y-3 mb-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 bg-gray-200 rounded-lg"></div>
+                        <div class="flex-1">
+                            <p class="text-charcoal text-sm font-medium">Silk Evening Dress</p>
+                            <p class="text-gray-500 text-xs">Qty: 1</p>
+                        </div>
+                        <p class="text-charcoal font-semibold">PKR 299</p>
+                    </div>
+                    
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 bg-gray-200 rounded-lg"></div>
+                        <div class="flex-1">
+                            <p class="text-charcoal text-sm font-medium">Diamond Earrings</p>
+                            <p class="text-gray-500 text-xs">Qty: 1</p>
+                        </div>
+                        <p class="text-charcoal font-semibold">PKR 159</p>
+                    </div>
+                    
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 bg-gray-200 rounded-lg"></div>
+                        <div class="flex-1">
+                            <p class="text-charcoal text-sm font-medium">Hair Styling Service</p>
+                            <p class="text-gray-500 text-xs">Qty: 1</p>
+                        </div>
+                        <p class="text-charcoal font-semibold">PKR 85</p>
+                    </div>
+                </div>
+
+                <hr class="border-plum my-4">
+
+                <!-- Pricing Details -->
+                <div class="space-y-2 text-sm">
+                    <div class="flex justify-between text-gray-500"><span>Subtotal</span><span>PKR 543</span></div>
+                    <div class="flex justify-between text-gray-500"><span>Delivery Fee</span><span>PKR 15</span></div>
+                    <div class="flex justify-between text-gray-500"><span>Discount</span><span>-PKR 25</span></div>
+                    <div class="flex justify-between text-gold font-bold text-lg pt-2 border-t border-gray-200"><span>Total</span><span>PKR 533</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Payment Section -->
+        <section id="payment-section" class="mb-6">
+            <div class="bg-white rounded-lg p-4">
+                <h2 class="text-rose text-lg font-semibold mb-4">Select Payment Method</h2>
+                
+                <div class="space-y-3">
+                    <label class="flex items-center space-x-3 cursor-pointer"><input type="radio" name="payment" value="cod" checked class="text-rose focus:ring-rose"><i class="fa-solid fa-money-bill text-charcoal"></i><span class="text-charcoal font-medium">Cash on Delivery</span></label>
+                    <label class="flex items-center space-x-3 cursor-pointer"><input type="radio" name="payment" value="store" class="text-rose focus:ring-rose"><i class="fa-solid fa-store text-charcoal"></i><span class="text-charcoal font-medium">Pay in Store</span></label>
+                    <label class="flex items-center space-x-3 cursor-not-allowed opacity-50"><input type="radio" name="payment" value="card" disabled class="text-gray-400"><i class="fa-solid fa-credit-card text-gray-400"></i><span class="text-gray-400 font-medium">Online Card Payment (Coming Soon)</span></label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Place Order Button -->
+        <section id="cta-section">
+            <button id="place-order" class="w-full bg-rose text-white font-bold py-4 rounded-lg text-lg">Place Order</button>
+        </section>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav id="bottom-nav" class="fixed bottom-0 left-0 right-0 bg-charcoal border-t border-gray-800 px-4 py-2">
+        <div class="flex justify-around items-center">
+            <button id="nav-home" class="flex flex-col items-center space-y-1 text-gray-400"><i class="fa-solid fa-home text-lg"></i><span class="text-xs">Home</span></button>
+            <button id="nav-salon" class="flex flex-col items-center space-y-1 text-gray-400"><i class="fa-solid fa-cut text-lg"></i><span class="text-xs">Salon</span></button>
+            <button id="nav-clothing" class="flex flex-col items-center space-y-1 text-gray-400"><i class="fa-solid fa-tshirt text-lg"></i><span class="text-xs">Clothing</span></button>
+            <button id="nav-cart" class="flex flex-col items-center space-y-1 text-gold"><i class="fa-solid fa-shopping-cart text-lg"></i><span class="text-xs">Cart</span></button>
+            <button id="nav-profile" class="flex flex-col items-center space-y-1 text-gray-400"><i class="fa-solid fa-user text-lg"></i><span class="text-xs">Profile</span></button>
+        </div>
+    </nav>
+
+    <script>
+      document.getElementById('back-btn').addEventListener('click', () => { window.location.href = 'cart.html'; });
+      document.getElementById('header-cart').addEventListener('click', () => { window.location.href = 'cart.html'; });
+      document.getElementById('place-order').addEventListener('click', () => { window.location.href = 'success.html'; });
+      document.getElementById('change-address').addEventListener('click', () => { window.location.href = 'addresses.html'; });
+      // bottom nav
+      document.getElementById('nav-home').addEventListener('click', () => { window.location.href = 'home.html'; });
+      document.getElementById('nav-salon').addEventListener('click', () => { window.location.href = 'salon.html'; });
+      document.getElementById('nav-clothing').addEventListener('click', () => { window.location.href = 'clothing.html'; });
+      document.getElementById('nav-cart').addEventListener('click', () => { window.location.href = 'cart.html'; });
+      document.getElementById('nav-profile').addEventListener('click', () => { alert('Profile coming soon'); });
+    </script>
+
+</body></html>

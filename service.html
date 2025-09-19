@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamorous - Service Detail</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = {
+      "theme": {
+        "extend": {
+          "colors": {
+            "charcoal": "#121212",
+            "roseMagenta": "#E91E63",
+            "gold": "#FFD700",
+            "plum": "#9C27B0"
+          },
+          "fontFamily": {
+            "playfair": ["Playfair Display", "serif"],
+            "inter": ["Inter", "sans-serif"]
+          }
+        }
+      }
+    };</script>
+    <script>window.FontAwesomeConfig = {autoReplaceSvg: 'nest'};</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <style>::-webkit-scrollbar { display: none;}</style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap">
+</head>
+<body class="bg-charcoal text-white font-custom">
+
+<!-- Header -->
+<header id="header" class="fixed top-0 w-full bg-charcoal/90 backdrop-blur-sm z-50 px-4 py-4 flex items-center justify-between">
+    <button id="back-btn" class="p-2">
+        <i class="fa-solid fa-arrow-left text-white text-lg"></i>
+    </button>
+    <h1 class="font-inter font-semibold text-roseMagenta text-lg">Service Detail</h1>
+    <div class="flex items-center gap-3">
+        <button id="header-cart" class="p-2 relative">
+            <i class="fa-solid fa-shopping-cart text-white text-lg"></i>
+            <span class="absolute -top-1 -right-1 bg-roseMagenta text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">2</span>
+        </button>
+        <button id="header-profile" class="p-2">
+            <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-1.jpg" class="w-8 h-8 rounded-full" alt="Profile">
+        </button>
+    </div>
+</header>
+
+<!-- Main Content -->
+<main id="main-content" class="pt-20 pb-24">
+    <!-- Service Image Section -->
+    <section id="service-image" class="px-4 mb-6">
+        <div class="relative rounded-2xl overflow-hidden">
+            <img class="w-full h-64 object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/9cdfbe23a9-9b07ec6fc89f76eced7d.png" alt="elegant bridal makeup artist applying makeup, luxurious salon setting, soft lighting, professional beauty treatment">
+            <div class="absolute top-4 right-4 bg-gold text-charcoal px-3 py-2 rounded-full font-semibold">
+                PKR 6,000
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Details -->
+    <section id="service-details" class="px-4 mb-6">
+        <h2 class="font-playfair font-bold text-2xl text-white mb-2">Bridal Makeup Premium</h2>
+        <p class="text-plum font-inter mb-3">
+            <i class="fa-regular fa-clock mr-2"></i>
+            Approx. 45 mins
+        </p>
+        <p class="text-gray-300 font-inter leading-relaxed">
+            Complete bridal makeup package including base, contouring, eye makeup, and lip color. Perfect for your special day with long-lasting formula and professional touch-ups included.
+        </p>
+    </section>
+
+    <!-- Stylists Section -->
+    <section id="stylists" class="mb-6">
+        <h3 class="text-white font-semibold text-lg px-4 mb-4">Choose Your Stylist</h3>
+        <div class="flex gap-4 px-4 overflow-x-auto">
+            <div class="flex-shrink-0 bg-gray-800 rounded-xl p-4 w-44">
+                <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-5.jpg" class="w-16 h-16 rounded-full mx-auto mb-3" alt="Stylist">
+                <h4 class="text-white font-semibold text-center mb-1">Sarah Khan</h4>
+                <div class="flex justify-center mb-2">
+                    <i class="fa-solid fa-star text-gold text-sm"></i>
+                    <i class="fa-solid fa-star text-gold text-sm"></i>
+                    <i class="fa-solid fa-star text-gold text-sm"></i>
+                    <i class="fa-solid fa-star text-gold text-sm"></i>
+                    <i class="fa-solid fa-star text-gold text-sm"></i>
+                </div>
+                <div class="flex flex-wrap gap-1 justify-center">
+                    <span class="bg-roseMagenta/20 text-roseMagenta text-xs px-2 py-1 rounded">Bridal</span>
+                    <span class="bg-gold/20 text-gold text-xs px-2 py-1 rounded">Expert</span>
+                </div>
+            </div>
+            <div class="flex-shrink-0 bg-gray-800 rounded-xl p-4 w-44">
+                <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-6.jpg" class="w-16 h-16 rounded-full mx-auto mb-3" alt="Stylist">
+                <h4 class="text-white font-semibold text-center mb-1">Aisha Ali</h4>
+                <div class="flex justify-center mb-2">
+                    <i class="fa-solid fa-star text-gold text-sm"></i>
+                    <i class="fa-solid fa-star text-gold text-sm"></i>
+                    <i class="fa-solid fa-star text-gold text-sm"></i>
+                    <i class="fa-solid fa-star text-gold text-sm"></i>
+                    <i class="fa-regular fa-star text-gray-400 text-sm"></i>
+                </div>
+                <div class="flex flex-wrap gap-1 justify-center">
+                    <span class="bg-roseMagenta/20 text-roseMagenta text-xs px-2 py-1 rounded">Makeup</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Date Picker -->
+    <section id="date-picker" class="mb-6">
+        <h3 class="text-white font-semibold text-lg px-4 mb-4">Select Date</h3>
+        <div class="flex gap-3 px-4 overflow-x-auto">
+            <div class="flex-shrink-0 bg-gray-800 rounded-lg p-3 text-center min-w-16">
+                <p class="text-gray-400 text-xs mb-1">MON</p>
+                <p class="text-white font-semibold">18</p>
+            </div>
+            <div class="flex-shrink-0 bg-gold rounded-lg p-3 text-center min-w-16">
+                <p class="text-charcoal text-xs mb-1">TUE</p>
+                <p class="text-charcoal font-semibold">19</p>
+            </div>
+            <div class="flex-shrink-0 bg-gray-800 rounded-lg p-3 text-center min-w-16">
+                <p class="text-gray-400 text-xs mb-1">WED</p>
+                <p class="text-white font-semibold">20</p>
+            </div>
+            <div class="flex-shrink-0 bg-gray-800 rounded-lg p-3 text-center min-w-16">
+                <p class="text-gray-400 text-xs mb-1">THU</p>
+                <p class="text-white font-semibold">21</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Time Slots -->
+    <section id="time-slots" class="mb-6">
+        <h3 class="text-white font-semibold text-lg px-4 mb-4">Available Times</h3>
+        <div class="grid grid-cols-3 gap-3 px-4">
+            <button class="py-3 px-4 rounded-lg border border-gray-600 text-white text-center">9:00 AM</button>
+            <button class="py-3 px-4 rounded-lg bg-gold text-charcoal font-semibold text-center">11:00 AM</button>
+            <button class="py-3 px-4 rounded-lg border border-gray-600 text-white text-center">1:00 PM</button>
+            <button class="py-3 px-4 rounded-lg border border-gray-600 text-white text-center">3:00 PM</button>
+            <button class="py-3 px-4 rounded-lg bg-gray-700 text-gray-500 text-center" disabled>5:00 PM</button>
+            <button class="py-3 px-4 rounded-lg border border-gray-600 text-white text-center">7:00 PM</button>
+        </div>
+    </section>
+
+    <!-- Notes Section -->
+    <section id="notes" class="px-4 mb-6">
+        <h3 class="text-white font-semibold text-lg mb-4">Additional Notes (Optional)</h3>
+        <textarea class="w-full bg-white/10 border border-gray-600 rounded-lg p-3 text-white placeholder-gray-400 resize-none" rows="3" placeholder="Any special requests or preferences..."></textarea>
+    </section>
+
+    <!-- Book Appointment Button -->
+    <section id="booking-cta" class="px-4">
+        <button class="w-full bg-roseMagenta text-white font-semibold py-4 rounded-xl text-lg" onclick="showConfirmation()">
+            Book Appointment
+        </button>
+    </section>
+</main>
+
+<!-- Bottom Navigation -->
+<nav id="bottom-nav" class="fixed bottom-0 w-full bg-charcoal border-t border-gray-800 px-4 py-2">
+    <div class="flex justify-around">
+        <button id="nav-home" class="flex flex-col items-center py-2">
+            <i class="fa-solid fa-home text-gray-400 text-xl mb-1"></i>
+            <span class="text-gray-400 text-xs">Home</span>
+        </button>
+        <button id="nav-salon" class="flex flex-col items-center py-2">
+            <i class="fa-solid fa-cut text-roseMagenta text-xl mb-1"></i>
+            <span class="text-roseMagenta text-xs">Salon</span>
+        </button>
+        <button id="nav-clothing" class="flex flex-col items-center py-2">
+            <i class="fa-solid fa-tshirt text-gray-400 text-xl mb-1"></i>
+            <span class="text-gray-400 text-xs">Clothing</span>
+        </button>
+        <button id="nav-cart" class="flex flex-col items-center py-2">
+            <i class="fa-solid fa-shopping-cart text-gray-400 text-xl mb-1"></i>
+            <span class="text-gray-400 text-xs">Cart</span>
+        </button>
+        <button id="nav-profile" class="flex flex-col items-center py-2">
+            <i class="fa-solid fa-user text-gray-400 text-xl mb-1"></i>
+            <span class="text-gray-400 text-xs">Profile</span>
+        </button>
+    </div>
+</nav>
+
+<!-- Confirmation Modal -->
+<div id="confirmation-modal" class="fixed inset-0 bg-black/70 flex items-center justify-center px-4 z-50 hidden">
+    <div class="bg-charcoal rounded-2xl p-6 w-full max-w-sm">
+        <h3 class="text-white font-playfair font-bold text-xl mb-4 text-center">Confirm Booking</h3>
+        <div class="space-y-3 mb-6">
+            <div class="flex justify-between">
+                <span class="text-gray-400">Service:</span>
+                <span class="text-white">Bridal Makeup Premium</span>
+            </div>
+            <div class="flex justify-between">
+                <span class="text-gray-400">Stylist:</span>
+                <span class="text-white">Sarah Khan</span>
+            </div>
+            <div class="flex justify-between">
+                <span class="text-gray-400">Date &amp; Time:</span>
+                <span class="text-white">Tue, 19 Sep - 11:00 AM</span>
+            </div>
+            <div class="flex justify-between font-semibold">
+                <span class="text-gray-400">Total:</span>
+                <span class="text-gold">PKR 6,000</span>
+            </div>
+        </div>
+        <div class="flex gap-3">
+            <button class="flex-1 bg-gray-700 text-white py-3 rounded-lg" onclick="hideConfirmation()">Cancel</button>
+            <button class="flex-1 bg-roseMagenta text-white py-3 rounded-lg font-semibold">Confirm</button>
+        </div>
+    </div>
+</div>
+
+<script>
+function showConfirmation() {
+    document.getElementById('confirmation-modal').classList.remove('hidden');
+}
+
+function hideConfirmation() {
+    document.getElementById('confirmation-modal').classList.add('hidden');
+}
+
+// Back navigation
+document.getElementById('back-btn').addEventListener('click', () => {
+  window.location.href = 'salon.html';
+});
+// header
+document.getElementById('header-cart').addEventListener('click', () => { window.location.href = 'cart.html'; });
+document.getElementById('header-profile').addEventListener('click', () => { window.location.href = 'profile.html'; });
+// bottom nav
+['nav-home','nav-salon','nav-clothing','nav-cart','nav-profile'].forEach(id => {
+  const map = { 'nav-home':'home.html','nav-salon':'salon.html','nav-clothing':'clothing.html','nav-cart':'cart.html','nav-profile':'profile.html' };
+  const el = document.getElementById(id);
+  if (el) el.addEventListener('click', () => { window.location.href = map[id]; });
+});
+</script>
+
+</body></html>

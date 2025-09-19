@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glamorous - Addresses</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{charcoal:'#121212',gold:'#C9A227',rose:'#E91E63'},fontFamily:{inter:['Inter','sans-serif'],playfair:['Playfair Display','serif']}}}};</script>
+  <script>window.FontAwesomeConfig={autoReplaceSvg:'nest'};</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <style>::-webkit-scrollbar{display:none}</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
+</head>
+<body class="bg-charcoal text-white">
+  <header class="px-4 py-4 border-b border-gray-800 flex items-center justify-between">
+    <button id="back-btn" class="p-2"><i class="fa-solid fa-arrow-left"></i></button>
+    <h1 class="text-lg text-gold font-playfair">My Addresses</h1>
+    <button id="add-btn" class="p-2 text-rose"><i class="fa-solid fa-plus"></i></button>
+  </header>
+
+  <main class="p-4 pb-24 space-y-4">
+    <div class="bg-gray-900 rounded-xl p-4">
+      <div class="flex items-center justify-between mb-2">
+        <div>
+          <p class="font-semibold">Home</p>
+          <p class="text-sm text-gray-400">Sarah Johnson · +1 (555) 123-4567</p>
+        </div>
+        <span class="px-2 py-1 rounded text-xs bg-gold text-charcoal font-semibold">Default</span>
+      </div>
+      <p class="text-sm">1234 Fashion Avenue, Suite 567, Beverly Hills, CA 90210</p>
+      <div class="flex items-center gap-3 mt-3 text-sm">
+        <button class="underline">Edit</button>
+        <button class="underline text-rose">Remove</button>
+      </div>
+    </div>
+
+    <div class="bg-gray-900 rounded-xl p-4">
+      <div class="flex items-center justify-between mb-2">
+        <div>
+          <p class="font-semibold">Work</p>
+          <p class="text-sm text-gray-400">Sarah Johnson · +1 (555) 123-4567</p>
+        </div>
+      </div>
+      <p class="text-sm">500 Market Street, Floor 8, San Francisco, CA 94105</p>
+      <div class="flex items-center gap-3 mt-3 text-sm">
+        <button class="underline">Set as Default</button>
+        <button class="underline">Edit</button>
+        <button class="underline text-rose">Remove</button>
+      </div>
+    </div>
+  </main>
+
+  <nav class="fixed bottom-0 left-0 right-0 bg-charcoal border-t border-gray-800">
+    <div class="flex justify-around py-3">
+      <button id="nav-home" class="flex flex-col items-center"><i class="fa-solid fa-home text-gray-400"></i><span class="text-xs text-gray-400">Home</span></button>
+      <button id="nav-salon" class="flex flex-col items-center"><i class="fa-solid fa-cut text-gray-400"></i><span class="text-xs text-gray-400">Salon</span></button>
+      <button id="nav-clothing" class="flex flex-col items-center"><i class="fa-solid fa-tshirt text-gray-400"></i><span class="text-xs text-gray-400">Clothing</span></button>
+      <button id="nav-cart" class="flex flex-col items-center"><i class="fa-solid fa-shopping-cart text-gray-400"></i><span class="text-xs text-gray-400">Cart</span></button>
+      <button id="nav-profile" class="flex flex-col items-center"><i class="fa-solid fa-user text-gray-400"></i><span class="text-xs text-gray-400">Profile</span></button>
+    </div>
+  </nav>
+
+  <script>
+    document.getElementById('back-btn').addEventListener('click',()=>{history.back()});
+    document.getElementById('add-btn').addEventListener('click',()=>{alert('Add address form coming soon')});
+    document.getElementById('nav-home').addEventListener('click',()=>{location.href='home.html'});
+    document.getElementById('nav-salon').addEventListener('click',()=>{location.href='salon.html'});
+    document.getElementById('nav-clothing').addEventListener('click',()=>{location.href='clothing.html'});
+    document.getElementById('nav-cart').addEventListener('click',()=>{location.href='cart.html'});
+    document.getElementById('nav-profile').addEventListener('click',()=>{location.href='profile.html'});
+  </script>
+</body></html>

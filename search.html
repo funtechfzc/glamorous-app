@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glamorous - Search</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{charcoal:'#121212',gold:'#C9A227',rose:'#E91E63'},fontFamily:{inter:['Inter','sans-serif']}}}};</script>
+  <script>window.FontAwesomeConfig={autoReplaceSvg:'nest'};</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <style>::-webkit-scrollbar{display:none}</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+</head>
+<body class="bg-charcoal text-white">
+  <header class="px-4 py-4 border-b border-gray-800 flex items-center gap-3">
+    <button id="back-btn" class="p-2"><i class="fa-solid fa-arrow-left"></i></button>
+    <div class="flex-1 relative">
+      <i class="fa-solid fa-search absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"></i>
+      <input id="search-input" type="text" placeholder="Search products and services" class="w-full bg-gray-900 rounded-full pl-10 pr-4 py-2 outline-none">
+    </div>
+    <button id="filter-btn" class="p-2"><i class="fa-solid fa-sliders"></i></button>
+  </header>
+
+  <main class="p-4 pb-24">
+    <h2 class="text-sm text-gray-400 mb-2">Popular searches</h2>
+    <div class="flex gap-2 flex-wrap mb-4">
+      <button class="px-3 py-1 rounded-full bg-gray-800 text-xs">Bridal</button>
+      <button class="px-3 py-1 rounded-full bg-gray-800 text-xs">Evening Dress</button>
+      <button class="px-3 py-1 rounded-full bg-gray-800 text-xs">Serum</button>
+      <button class="px-3 py-1 rounded-full bg-gray-800 text-xs">Kurta</button>
+    </div>
+
+    <h2 class="text-sm text-gray-400 mb-2">Results</h2>
+    <div class="grid grid-cols-2 gap-4">
+      <div class="bg-gray-900 rounded-xl overflow-hidden cursor-pointer" onclick="location.href='product.html'">
+        <img class="w-full h-40 object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/b6d30f3ef1-8136a3847292599b11c7.png" alt="">
+        <div class="p-3"><h3 class="text-sm font-medium">Festive Lawn 3-Pc</h3><p class="text-gold font-semibold">$89.99</p></div>
+      </div>
+      <div class="bg-gray-900 rounded-xl overflow-hidden cursor-pointer" onclick="location.href='service.html'">
+        <img class="w-full h-40 object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/aeff084520-af07e6fd1706881d5dfd.png" alt="">
+        <div class="p-3"><h3 class="text-sm font-medium">Hair Styling</h3><p class="text-gray-400 text-xs">Salon Service</p></div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById('back-btn').addEventListener('click',()=>{history.back()});
+  </script>
+</body></html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamorous - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script> window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+    <style>
+        ::-webkit-scrollbar { display: none;}
+        .gradient-border {
+            background: linear-gradient(45deg, #E91E63, #C9A227);
+            padding: 2px;
+            border-radius: 12px;
+        }
+        .gradient-border-inner {
+            background: #121212;
+            border-radius: 10px;
+        }
+    </style>
+    <script>tailwind.config = {
+  "theme": {
+    "extend": {
+      "fontFamily": {
+        "playfair": [
+          "Playfair Display",
+          "serif"
+        ],
+        "inter": [
+          "Inter",
+          "sans-serif"
+        ]
+      },
+      "colors": {
+        "deep-charcoal": "#121212",
+        "rose-magenta": "#E91E63",
+        "champagne-gold": "#C9A227",
+        "snow-white": "#FAFAFA",
+        "plum": "#6B1E6B"
+      }
+    }
+  }
+};</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap"><style>
+      body {
+        font-family: 'Inter', sans-serif !important;
+      }
+      
+      /* Preserve Font Awesome icons */
+      .fa, .fas, .far, .fal, .fab {
+        font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands" !important;
+      }
+    </style><style>
+  .highlighted-section {
+    outline: 2px solid #3F20FB;
+    background-color: rgba(63, 32, 251, 0.1);
+  }
+
+  .edit-button {
+    position: absolute;
+    z-index: 1000;
+  }
+
+  ::-webkit-scrollbar {
+    display: none;
+  }
+
+  html, body {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  </style></head>
+<body class="bg-deep-charcoal text-snow-white font-custom">
+
+    <!-- Top App Bar -->
+    <header id="header" class="bg-deep-charcoal border-b border-gray-800 px-4 py-3 sticky top-0 z-50">
+        <div class="flex items-center justify-between">
+            <div class="text-rose-magenta font-playfair text-xl font-bold">Glamorous</div>
+            
+            <div class="flex items-center bg-gray-800 rounded-full p-1">
+                <button id="tab-salon" class="px-4 py-2 rounded-full bg-champagne-gold text-deep-charcoal text-sm font-medium">Salon</button>
+                <button id="tab-clothing" class="px-4 py-2 rounded-full text-gray-400 text-sm font-medium">Clothing</button>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <i class="fa-solid fa-magnifying-glass text-snow-white text-lg"></i>
+                <div class="relative">
+                    <i class="fa-solid fa-bell text-snow-white text-lg"></i>
+                    <div class="absolute -top-1 -right-1 w-2 h-2 bg-rose-magenta rounded-full"></div>
+                </div>
+                <div class="relative">
+                    <i class="fa-solid fa-shopping-bag text-snow-white text-lg"></i>
+                    <div class="absolute -top-1 -right-1 w-4 h-4 bg-champagne-gold rounded-full flex items-center justify-center text-xs text-deep-charcoal font-medium">3</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner Carousel -->
+    <section id="hero-carousel" class="px-4 py-6">
+        <div class="flex space-x-4 overflow-x-auto">
+            <div class="min-w-full bg-gradient-to-r from-rose-magenta to-pink-500 rounded-2xl p-6 relative overflow-hidden">
+                <div class="relative z-10">
+                    <h3 class="text-2xl font-playfair font-bold mb-2">Bridal Makeup</h3>
+                    <p class="text-lg mb-4">Get 10% Off on Complete Package</p>
+                    <button class="bg-snow-white text-rose-magenta px-6 py-2 rounded-full font-medium">Book Now</button>
+                </div>
+                <img class="absolute right-0 top-0 w-32 h-32 opacity-20" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/5def649d8f-bdbce0a422c1c6792f27.png" alt="elegant bridal makeup brushes and cosmetics luxury style">
+            </div>
+            
+            <div class="min-w-full bg-gradient-to-r from-champagne-gold to-yellow-500 rounded-2xl p-6 relative overflow-hidden">
+                <div class="relative z-10">
+                    <h3 class="text-2xl font-playfair font-bold text-deep-charcoal mb-2">Festive Arrivals</h3>
+                    <p class="text-lg text-deep-charcoal mb-4">New Collection is Here</p>
+                    <button class="bg-deep-charcoal text-champagne-gold px-6 py-2 rounded-full font-medium">Shop Now</button>
+                </div>
+                <img class="absolute right-0 top-0 w-32 h-32 opacity-20" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/c334ba0c4e-da327c3b1250624994c2.png" alt="elegant fashion clothing festive wear luxury style">
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Service Tiles -->
+    <section id="service-tiles" class="px-4 pb-6">
+        <div class="grid grid-cols-2 gap-4">
+            <div id="tile-salon" class="bg-rose-magenta rounded-2xl p-6 h-40 flex flex-col justify-between cursor-pointer transform transition-transform duration-200 hover:scale-[1.02] active:scale-95">
+                <i class="fa-solid fa-cut text-snow-white text-3xl"></i>
+                <div>
+                    <h3 class="text-xl font-playfair font-bold text-snow-white">Salon</h3>
+                    <p class="text-snow-white opacity-90">Services</p>
+                </div>
+            </div>
+            
+            <div id="tile-clothing" class="bg-champagne-gold rounded-2xl p-6 h-40 flex flex-col justify-between cursor-pointer transform transition-transform duration-200 hover:scale-[1.02] active:scale-95">
+                <i class="fa-solid fa-shopping-bag text-plum text-3xl"></i>
+                <div>
+                    <h3 class="text-xl font-playfair font-bold text-plum">Clothing</h3>
+                    <p class="text-plum opacity-90">Collection</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Promotions -->
+    <section id="featured-promotions" class="pb-6">
+        <div class="px-4 mb-4">
+            <h2 class="text-xl font-playfair font-bold">Featured Promotions</h2>
+        </div>
+        
+        <div class="flex space-x-4 overflow-x-auto px-4">
+            <div class="min-w-[280px] bg-gray-800 rounded-xl p-4">
+                <img class="w-full h-32 rounded-lg mb-3" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/fd540853c8-3c3fd1c26e42f02d2ebb.png" alt="bridal makeup artist luxury salon elegant">
+                <h3 class="font-semibold mb-1">Bridal Package</h3>
+                <p class="text-gray-400 text-sm mb-2">Complete makeup &amp; hair</p>
+                <div class="text-champagne-gold font-bold">PKR 15,000</div>
+            </div>
+            
+            <div class="min-w-[280px] bg-gray-800 rounded-xl p-4">
+                <img class="w-full h-32 rounded-lg mb-3" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/fa78d07dd5-2cfc84021c739602a133.png" alt="party makeup glamorous luxury salon">
+                <h3 class="font-semibold mb-1">Party Glam</h3>
+                <p class="text-gray-400 text-sm mb-2">Perfect for events</p>
+                <div class="text-champagne-gold font-bold">PKR 5,000</div>
+            </div>
+            
+            <div class="min-w-[280px] bg-gray-800 rounded-xl p-4">
+                <img class="w-full h-32 rounded-lg mb-3" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/71fbd4ebe6-df4c0424f5ddef068d34.png" alt="festive clothing collection luxury fashion">
+                <h3 class="font-semibold mb-1">Festive Lawn</h3>
+                <p class="text-gray-400 text-sm mb-2">Premium collection</p>
+                <div class="text-champagne-gold font-bold">PKR 3,500</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mixed Feed -->
+    <section id="mixed-feed" class="px-4 pb-20">
+        <div class="mb-4">
+            <h2 class="text-xl font-playfair font-bold">Trending Now</h2>
+        </div>
+        
+        <div class="grid grid-cols-2 gap-4">
+            <div class="bg-gray-800 rounded-xl overflow-hidden">
+                <img class="w-full h-32" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/aeff084520-af07e6fd1706881d5dfd.png" alt="hair styling salon luxury treatment">
+                <div class="p-3">
+                    <h3 class="font-semibold text-sm">Hair Styling</h3>
+                    <p class="text-gray-400 text-xs">From PKR 2,000</p>
+                </div>
+            </div>
+            
+            <div class="bg-gray-800 rounded-xl overflow-hidden">
+                <img class="w-full h-32" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/a2b03a8d6c-92a93c2640a8b572ae19.png" alt="elegant dress luxury fashion clothing">
+                <div class="p-3">
+                    <h3 class="font-semibold text-sm">Designer Dress</h3>
+                    <p class="text-gray-400 text-xs">PKR 8,500</p>
+                </div>
+            </div>
+            
+            <div class="bg-gray-800 rounded-xl overflow-hidden">
+                <img class="w-full h-32" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/56b900364f-a2ef605e2ef354b49c2e.png" alt="facial treatment luxury spa salon">
+                <div class="p-3">
+                    <h3 class="font-semibold text-sm">Facial Treatment</h3>
+                    <p class="text-gray-400 text-xs">From PKR 1,500</p>
+                </div>
+            </div>
+            
+            <div class="bg-gray-800 rounded-xl overflow-hidden">
+                <img class="w-full h-32" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/73caa14a80-bfc3e45ca069f445d5b8.png" alt="jewelry accessories luxury fashion">
+                <div class="p-3">
+                    <h3 class="font-semibold text-sm">Accessories</h3>
+                    <p class="text-gray-400 text-xs">From PKR 500</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Navigation -->
+    <nav id="bottom-nav" class="fixed bottom-0 left-0 right-0 bg-deep-charcoal border-t border-gray-800 px-4 py-2">
+        <div class="flex justify-around items-center">
+            <div id="nav-home" class="flex flex-col items-center py-2 cursor-pointer">
+                <i class="fa-solid fa-home text-champagne-gold text-xl mb-1"></i>
+                <span class="text-xs text-champagne-gold">Home</span>
+            </div>
+            <div id="nav-salon" class="flex flex-col items-center py-2 cursor-pointer">
+                <i class="fa-solid fa-cut text-snow-white text-xl mb-1"></i>
+                <span class="text-xs text-snow-white">Salon</span>
+            </div>
+            <div id="nav-clothing" class="flex flex-col items-center py-2 cursor-pointer">
+                <i class="fa-solid fa-tshirt text-snow-white text-xl mb-1"></i>
+                <span class="text-xs text-snow-white">Clothing</span>
+            </div>
+            <div id="nav-cart" class="flex flex-col items-center py-2 cursor-pointer">
+                <i class="fa-solid fa-shopping-cart text-snow-white text-xl mb-1"></i>
+                <span class="text-xs text-snow-white">Cart</span>
+            </div>
+            <div id="nav-profile" class="flex flex-col items-center py-2 cursor-pointer">
+                <i class="fa-solid fa-user text-snow-white text-xl mb-1"></i>
+                <span class="text-xs text-snow-white">Profile</span>
+            </div>
+        </div>
+    </nav>
+
+
+    <script>
+      // Navigate to Salon page when salon tile is clicked
+      (function(){
+        const salonTile = document.getElementById('tile-salon');
+        if (salonTile) {
+          salonTile.addEventListener('click', function(){
+            this.style.transform = 'scale(0.98)';
+            setTimeout(() => {
+              this.style.transform = '';
+              window.location.href = 'salon.html';
+            }, 120);
+          });
+        }
+        const clothingTile = document.getElementById('tile-clothing');
+        if (clothingTile) {
+          clothingTile.addEventListener('click', function(){
+            this.style.transform = 'scale(0.98)';
+            setTimeout(() => {
+              this.style.transform = '';
+              window.location.href = 'clothing.html';
+            }, 120);
+          });
+        }
+      })();
+    </script>
+
+    <script>
+      // Bottom nav wiring + header tabs
+      (function(){
+        // Header segmented controls
+        const tabSalon = document.getElementById('tab-salon');
+        if (tabSalon) tabSalon.addEventListener('click', ()=> { window.location.href = 'salon.html'; });
+        const tabClothing = document.getElementById('tab-clothing');
+        if (tabClothing) tabClothing.addEventListener('click', ()=> { window.location.href = 'clothing.html'; });
+
+        const nav = {
+          'nav-home': 'home.html',
+          'nav-salon': 'salon.html',
+          'nav-clothing': 'clothing.html',
+          'nav-cart': 'cart.html'
+        };
+        Object.entries(nav).forEach(([id, url]) => {
+          const el = document.getElementById(id);
+          if (el) el.addEventListener('click', () => { window.location.href = url; });
+        });
+        const profile = document.getElementById('nav-profile');
+        if (profile) profile.addEventListener('click', () => { window.location.href = 'profile.html'; });
+      })();
+    </script>
+
+</body></html>

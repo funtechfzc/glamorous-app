@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamorous - Salon Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script> window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+    <script>tailwind.config = {
+  "theme": {
+    "extend": {
+      "fontFamily": {
+        "playfair": [
+          "Playfair Display",
+          "serif"
+        ],
+        "inter": [
+          "Inter",
+          "sans-serif"
+        ]
+      },
+      "colors": {
+        "charcoal": "#121212",
+        "rose": "#E91E63",
+        "gold": "#C9A227",
+        "snow": "#FAFAFA"
+      }
+    }
+  }
+};</script>
+    <style>::-webkit-scrollbar { display: none;}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap"><style>
+      body { font-family: 'Inter', sans-serif !important; }
+      .fa, .fas, .far, .fal, .fab { font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands" !important; }
+      .highlighted-section { outline: 2px solid #3F20FB; background-color: rgba(63, 32, 251, 0.1); }
+      .edit-button { position: absolute; z-index: 1000; }
+      ::-webkit-scrollbar { display: none; }
+      html, body { -ms-overflow-style: none; scrollbar-width: none; }
+  </style></head>
+<body class="bg-charcoal text-snow font-custom">
+    
+    <header id="header" class="bg-charcoal border-b border-gray-800 px-4 py-3 flex items-center justify-between">
+        <div class="flex items-center cursor-pointer" id="back-btn">
+            <i class="fa-solid fa-arrow-left text-snow text-xl mr-3"></i>
+            <span class="text-snow font-medium text-lg">Salon</span>
+        </div>
+        <div class="flex items-center space-x-4">
+            <i class="fa-solid fa-shopping-cart text-snow text-xl"></i>
+            <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-1.jpg" alt="Profile" class="w-8 h-8 rounded-full">
+        </div>
+    </header>
+
+    <main id="main-content" class="pb-20">
+        <section id="hero-section" class="px-4 py-6">
+            <h1 class="text-3xl font-playfair font-bold text-rose mb-2">Salon Services</h1>
+            <p class="text-snow/80 text-sm">Choose from our beauty and grooming options.</p>
+        </section>
+
+        <section id="filter-bar" class="px-4 mb-6">
+            <div class="flex bg-gray-800 rounded-lg p-1">
+                <button class="flex-1 py-2 px-4 rounded-md bg-gold text-white font-medium text-sm">Women</button>
+                <button class="flex-1 py-2 px-4 rounded-md text-snow/70 font-medium text-sm">Men</button>
+                <button class="flex-1 py-2 px-4 rounded-md text-snow/70 font-medium text-sm">Packages</button>
+            </div>
+        </section>
+
+        <section id="hair-section" class="mb-8">
+            <div class="flex items-center px-4 mb-4">
+                <span class="text-snow font-semibold text-lg mr-3">Hair</span>
+                <div class="w-8 h-0.5 bg-rose"></div>
+            </div>
+            
+            <div id="hair-services" class="space-y-3 px-4">
+                <div class="bg-gray-900 rounded-lg p-4 shadow-lg flex">
+                    <img class="w-16 h-16 rounded-lg object-cover mr-4" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/8d61d1dcb3-d34071d776c086d6e079.png" alt="professional hair salon haircut styling chair">
+                    <div class="flex-1">
+                        <h3 class="text-snow font-semibold mb-1">Haircut &amp; Blowdry</h3>
+                        <p class="text-gray-400 text-sm mb-2">Professional cut with styling - 45 mins</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gold font-bold text-lg">PKR 65</span>
+                            <button class="book-btn bg-rose text-white px-4 py-1.5 rounded-md text-sm font-medium">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 rounded-lg p-4 shadow-lg flex">
+                    <img class="w-16 h-16 rounded-lg object-cover mr-4" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/4336e904f8-aa78faa5581a3e0758dc.png" alt="hair coloring salon highlights balayage">
+                    <div class="flex-1">
+                        <h3 class="text-snow font-semibold mb-1">Hair Color</h3>
+                        <p class="text-gray-400 text-sm mb-2">Full color or highlights - 90 mins</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gold font-bold text-lg">PKR 120</span>
+                            <button class="book-btn bg-rose text-white px-4 py-1.5 rounded-md text-sm font-medium">Book</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="makeup-section" class="mb-8">
+            <div class="flex items-center px-4 mb-4">
+                <span class="text-snow font-semibold text-lg mr-3">Makeup</span>
+                <div class="w-8 h-0.5 bg-rose"></div>
+            </div>
+            
+            <div id="makeup-services" class="space-y-3 px-4">
+                <div class="bg-gray-900 rounded-lg p-4 shadow-lg flex">
+                    <img class="w-16 h-16 rounded-lg object-cover mr-4" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/05686ad761-6c6e09ef01ed3298af6f.png" alt="professional makeup artist glamour evening look">
+                    <div class="flex-1">
+                        <h3 class="text-snow font-semibold mb-1">Evening Glam</h3>
+                        <p class="text-gray-400 text-sm mb-2">Full glamour makeup - 60 mins</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gold font-bold text-lg">PKR 85</span>
+                            <button class="book-btn bg-rose text-white px-4 py-1.5 rounded-md text-sm font-medium">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 rounded-lg p-4 shadow-lg flex">
+                    <img class="w-16 h-16 rounded-lg object-cover mr-4" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/62e13e4c40-121a27a87642b007d940.png" alt="natural everyday makeup beauty routine">
+                    <div class="flex-1">
+                        <h3 class="text-snow font-semibold mb-1">Natural Look</h3>
+                        <p class="text-gray-400 text-sm mb-2">Fresh daily makeup - 30 mins</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gold font-bold text-lg">PKR 45</span>
+                            <button class="book-btn bg-rose text-white px-4 py-1.5 rounded-md text-sm font-medium">Book</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="bridal-section" class="mb-8">
+            <div class="flex items-center px-4 mb-4">
+                <span class="text-snow font-semibold text-lg mr-3">Bridal Packages</span>
+                <div class="w-8 h-0.5 bg-rose"></div>
+            </div>
+            
+            <div id="bridal-services" class="space-y-3 px-4">
+                <div class="bg-gray-900 rounded-lg p-4 shadow-lg flex">
+                    <img class="w-16 h-16 rounded-lg object-cover mr-4" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/58675a2758-d900b6a5a97b8c83926f.png" alt="bridal wedding makeup hair styling elegant">
+                    <div class="flex-1">
+                        <h3 class="text-snow font-semibold mb-1">Bridal Complete</h3>
+                        <p class="text-gray-400 text-sm mb-2">Hair + Makeup + Trial - 3 hours</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gold font-bold text-lg">PKR 285</span>
+                            <button class="bg-rose text-white px-4 py-1.5 rounded-md text-sm font-medium">Book</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="fab" class="fixed bottom-24 right-4 w-14 h-14 bg-gold rounded-full flex items-center justify-center shadow-lg">
+        <i class="fa-solid fa-calendar text-white text-lg"></i>
+    </div>
+
+    <nav id="bottom-nav" class="fixed bottom-0 left-0 right-0 bg-gray-900 border-t border-gray-800 px-4 py-2">
+        <div class="flex justify-around items-center">
+            <div class="text-center cursor-pointer" id="nav-home">
+                <i class="fa-solid fa-home text-snow/60 text-xl mb-1"></i>
+                <span class="text-xs text-snow/60">Home</span>
+            </div>
+            <div class="text-center" id="nav-salon">
+                <i class="fa-solid fa-cut text-rose text-xl mb-1"></i>
+                <span class="text-xs text-rose">Salon</span>
+            </div>
+            <div class="text-center cursor-pointer" id="nav-clothing">
+                <i class="fa-solid fa-tshirt text-snow/60 text-xl mb-1"></i>
+                <span class="text-xs text-snow/60">Clothing</span>
+            </div>
+            <div class="text-center cursor-pointer" id="nav-cart">
+                <i class="fa-solid fa-shopping-bag text-snow/60 text-xl mb-1"></i>
+                <span class="text-xs text-snow/60">Cart</span>
+            </div>
+            <div class="text-center cursor-pointer" id="nav-profile">
+                <i class="fa-solid fa-user text-snow/60 text-xl mb-1"></i>
+                <span class="text-xs text-snow/60">Profile</span>
+            </div>
+        </div>
+    </nav>
+
+    <script>
+      document.getElementById('back-btn').addEventListener('click', () => {
+        window.location.href = 'home.html';
+      });
+      document.getElementById('nav-home').addEventListener('click', () => {
+        window.location.href = 'home.html';
+      });
+      // other bottom nav
+      const navMap = { 'nav-clothing': 'clothing.html', 'nav-cart': 'cart.html', 'nav-profile': 'profile.html' };
+      Object.entries(navMap).forEach(([id, url]) => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('click', () => { window.location.href = url; });
+      });
+      // Wire all Book buttons to navigate to service.html
+      document.querySelectorAll('.book-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          window.location.href = 'service.html';
+        });
+      });
+    </script>
+
+</body></html>

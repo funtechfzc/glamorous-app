@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glamorous - Women's Pret</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script> window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  
+  <style>
+    ::-webkit-scrollbar { display: none;}
+    body { font-family: 'Inter', sans-serif; }
+    .glow-gold { text-shadow: 0 0 10px rgba(201, 162, 39, 0.3); }
+    .filter-active { background: linear-gradient(135deg, #E91E63, #AD1457); }
+  </style>
+  <script>tailwind.config = {
+    theme: { extend: { colors: { charcoal: '#121212', gold: '#C9A227', roseMagenta: '#E91E63' } } }
+  };</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap">
+</head>
+<body class="bg-charcoal text-white font-custom">
+
+  <!-- Header -->
+  <header id="header" class="fixed top-0 w-full bg-charcoal border-b border-gray-800 z-50">
+      <div class="flex items-center justify-between px-4 py-4">
+          <button id="back-btn" class="p-2">
+              <i class="fa-solid fa-arrow-left text-white text-lg"></i>
+          </button>
+          <h1 class="text-gold text-lg font-semibold glow-gold">Women's Pret</h1>
+          <div class="flex items-center space-x-4">
+              <button class="relative p-2">
+                  <i class="fa-regular fa-heart text-white text-lg"></i>
+              </button>
+              <button id="header-cart" class="relative p-2">
+                  <i class="fa-solid fa-shopping-cart text-white text-lg"></i>
+                  <span class="absolute -top-1 -right-1 bg-roseMagenta text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+              </button>
+          </div>
+      </div>
+  </header>
+
+  <!-- Filter Bar -->
+  <section id="filter-bar" class="fixed top-16 w-full bg-charcoal border-b border-gray-800 z-40">
+      <div class="flex items-center justify-between px-4 py-3">
+          <div class="flex items-center space-x-3">
+              <button class="flex items-center space-x-2 bg-gray-800 px-3 py-2 rounded-lg">
+                  <i class="fa-solid fa-sort text-gray-300 text-sm"></i>
+                  <span class="text-sm text-gray-300">Sort</span>
+              </button>
+              <button class="filter-active flex items-center space-x-2 px-3 py-2 rounded-lg">
+                  <i class="fa-solid fa-filter text-white text-sm"></i>
+                  <span class="text-sm text-white">Filter</span>
+              </button>
+          </div>
+          <button id="search-btn" class="p-2">
+              <i class="fa-solid fa-search text-gray-300 text-lg"></i>
+          </button>
+      </div>
+      <div class="px-4 pb-3">
+          <div class="flex space-x-2">
+              <span class="bg-roseMagenta px-3 py-1 rounded-full text-xs text-white">Size: M</span>
+              <span class="bg-roseMagenta px-3 py-1 rounded-full text-xs text-white">Price: $50-100</span>
+          </div>
+      </div>
+  </section>
+
+  <!-- Product Grid -->
+  <main id="product-grid" class="pt-32 pb-24 px-4">
+      <div class="grid grid-cols-2 gap-4">
+          <!-- Product Cards -->
+          <div id="product-1" class="product-card bg-gray-900 rounded-xl overflow-hidden cursor-pointer">
+              <div class="relative">
+                  <img class="w-full h-48 object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/b6d30f3ef1-8136a3847292599b11c7.png" alt="elegant festive lawn 3-piece outfit on white background, luxury fashion photography">
+                  <button class="absolute top-3 right-3 bg-black bg-opacity-50 p-2 rounded-full">
+                      <i class="fa-regular fa-heart text-white text-sm"></i>
+                  </button>
+              </div>
+              <div class="p-3">
+                  <h3 class="text-white text-sm font-medium mb-1">Festive Lawn 3-Pc</h3>
+                  <p class="text-gold text-lg font-semibold">PKR 89.99</p>
+              </div>
+          </div>
+
+          <div id="product-2" class="product-card bg-gray-900 rounded-xl overflow-hidden cursor-pointer">
+              <div class="relative">
+                  <img class="w-full h-48 object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/bbb2a0f33e-203fef6936b1a72f316c.png" alt="stylish pret kurta on white background, modern Pakistani fashion">
+                  <button class="absolute top-3 right-3 bg-black bg-opacity-50 p-2 rounded-full">
+                      <i class="fa-solid fa-heart text-roseMagenta text-sm"></i>
+                  </button>
+              </div>
+              <div class="p-3">
+                  <h3 class="text-white text-sm font-medium mb-1">Pret Kurta</h3>
+                  <p class="text-gold text-lg font-semibold">PKR 65.00</p>
+              </div>
+          </div>
+
+          <div id="product-3" class="product-card bg-gray-900 rounded-xl overflow-hidden cursor-pointer">
+              <div class="relative">
+                  <img class="w-full h-48 object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/5850d61f1f-34c155982a7563ad2e79.png" alt="elegant maxi dress on white background, luxury fashion photography">
+                  <button class="absolute top-3 right-3 bg-black bg-opacity-50 p-2 rounded-full">
+                      <i class="fa-regular fa-heart text-white text-sm"></i>
+                  </button>
+              </div>
+              <div class="p-3">
+                  <h3 class="text-white text-sm font-medium mb-1">Maxi Dress</h3>
+                  <p class="text-gold text-lg font-semibold">PKR 120.00</p>
+              </div>
+          </div>
+
+          <div id="product-4" class="product-card bg-gray-900 rounded-xl overflow-hidden cursor-pointer">
+              <div class="relative">
+                  <img class="w-full h-48 object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/8dc7257bda-cb5e864879f415496aff.png" alt="designer embroidered shirt on white background, Pakistani fashion">
+                  <button class="absolute top-3 right-3 bg-black bg-opacity-50 p-2 rounded-full">
+                      <i class="fa-regular fa-heart text-white text-sm"></i>
+                  </button>
+              </div>
+              <div class="p-3">
+                  <h3 class="text-white text-sm font-medium mb-1">Embroidered Shirt</h3>
+                  <p class="text-gold text-lg font-semibold">PKR 75.50</p>
+              </div>
+          </div>
+
+          <div id="product-5" class="product-card bg-gray-900 rounded-xl overflow-hidden cursor-pointer">
+              <div class="relative">
+                  <img class="w-full h-48 object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/32ecbc83b1-c8ba2fd73051ad16c8de.png" alt="luxury palazzo pants on white background, elegant fashion">
+                  <button class="absolute top-3 right-3 bg-black bg-opacity-50 p-2 rounded-full">
+                      <i class="fa-regular fa-heart text-white text-sm"></i>
+                  </button>
+              </div>
+              <div class="p-3">
+                  <h3 class="text-white text-sm font-medium mb-1">Palazzo Pants</h3>
+                  <p class="text-gold text-lg font-semibold">PKR 55.00</p>
+              </div>
+          </div>
+
+          <div id="product-6" class="product-card bg-gray-900 rounded-xl overflow-hidden cursor-pointer">
+              <div class="relative">
+                  <img class="w-full h-48 object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/ee512bf2b1-00d3a858a2b2d43c832c.png" alt="elegant dupatta on white background, luxury Pakistani fashion accessory">
+                  <button class="absolute top-3 right-3 bg-black bg-opacity-50 p-2 rounded-full">
+                      <i class="fa-regular fa-heart text-white text-sm"></i>
+                  </button>
+              </div>
+              <div class="p-3">
+                  <h3 class="text-white text-sm font-medium mb-1">Designer Dupatta</h3>
+                  <p class="text-gold text-lg font-semibold">PKR 35.99</p>
+              </div>
+          </div>
+      </div>
+  </main>
+
+  <!-- Floating Cart Button -->
+  <button id="floating-cart" class="fixed bottom-20 right-4 bg-gold p-4 rounded-full shadow-lg z-50">
+      <i class="fa-solid fa-shopping-bag text-charcoal text-lg"></i>
+      <span class="absolute -top-2 -right-2 bg-roseMagenta text-white text-xs rounded-full w-6 h-6 flex items-center justify-center">5</span>
+  </button>
+
+  <!-- Bottom Navigation -->
+  <nav id="bottom-nav" class="fixed bottom-0 w-full bg-charcoal border-t border-gray-800">
+      <div class="flex items-center justify-around py-3">
+          <button id="nav-home" class="flex flex-col items-center space-y-1">
+              <i class="fa-solid fa-home text-gray-400 text-lg"></i>
+              <span class="text-xs text-gray-400">Home</span>
+          </button>
+          <button id="nav-salon" class="flex flex-col items-center space-y-1">
+              <i class="fa-solid fa-cut text-gray-400 text-lg"></i>
+              <span class="text-xs text-gray-400">Salon</span>
+          </button>
+          <button id="nav-clothing" class="flex flex-col items-center space-y-1">
+              <i class="fa-solid fa-tshirt text-gold text-lg"></i>
+              <span class="text-xs text-gold">Clothing</span>
+          </button>
+          <button id="nav-cart" class="flex flex-col items-center space-y-1">
+              <i class="fa-solid fa-shopping-cart text-gray-400 text-lg"></i>
+              <span class="text-xs text-gray-400">Cart</span>
+          </button>
+          <button id="nav-profile" class="flex flex-col items-center space-y-1">
+              <i class="fa-solid fa-user text-gray-400 text-lg"></i>
+              <span class="text-xs text-gray-400">Profile</span>
+          </button>
+      </div>
+  </nav>
+
+  <script>
+    // Navigation wiring
+    document.getElementById('back-btn').addEventListener('click', () => { window.location.href = 'home.html'; });
+    document.getElementById('header-cart').addEventListener('click', () => { window.location.href = 'cart.html'; });
+
+    // Product routing
+    document.querySelectorAll('.product-card').forEach(card => {
+      card.addEventListener('click', () => { window.location.href = 'product.html'; });
+    });
+
+    // Floating cart -> cart
+    document.getElementById('floating-cart').addEventListener('click', () => { window.location.href = 'cart.html'; });
+
+    // Bottom nav
+    document.getElementById('nav-home').addEventListener('click', () => { window.location.href = 'home.html'; });
+    document.getElementById('nav-salon').addEventListener('click', () => { window.location.href = 'salon.html'; });
+    document.getElementById('nav-clothing').addEventListener('click', () => { window.location.href = 'clothing.html'; });
+    document.getElementById('nav-cart').addEventListener('click', () => { window.location.href = 'cart.html'; });
+    document.getElementById('nav-profile').addEventListener('click', () => { window.location.href = 'profile.html'; });
+    document.getElementById('search-btn').addEventListener('click', () => { window.location.href = 'search.html'; });
+  </script>
+</body></html>

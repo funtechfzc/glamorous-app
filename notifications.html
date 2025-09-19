@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glamorous - Notifications</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{charcoal:'#121212',gold:'#C9A227',rose:'#E91E63'},fontFamily:{inter:['Inter','sans-serif']}}}};</script>
+  <script>window.FontAwesomeConfig={autoReplaceSvg:'nest'};</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <style>::-webkit-scrollbar{display:none}</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
+</head>
+<body class="bg-charcoal text-white">
+  <header class="px-4 py-4 border-b border-gray-800 flex items-center justify-between">
+    <button id="back-btn" class="p-2"><i class="fa-solid fa-arrow-left"></i></button>
+    <h1 class="text-lg text-gold font-semibold">Notifications</h1>
+    <span class="w-6"></span>
+  </header>
+
+  <main class="p-4 pb-24 space-y-3">
+    <div class="bg-gray-900 rounded-lg p-3 flex items-start gap-3">
+      <i class="fa-solid fa-truck text-gold mt-1"></i>
+      <div>
+        <p class="font-medium">Order #GL2024001 shipped</p>
+        <p class="text-sm text-gray-400">Expected in 2–4 days</p>
+      </div>
+    </div>
+    <div class="bg-gray-900 rounded-lg p-3 flex items-start gap-3">
+      <i class="fa-regular fa-heart text-rose mt-1"></i>
+      <div>
+        <p class="font-medium">Wishlist price drop</p>
+        <p class="text-sm text-gray-400">Maxi Dress now $109</p>
+      </div>
+    </div>
+  </main>
+
+  <nav class="fixed bottom-0 left-0 right-0 bg-charcoal border-t border-gray-800">
+    <div class="flex justify-around py-3">
+      <button id="nav-home" class="flex flex-col items-center"><i class="fa-solid fa-home text-gray-400"></i><span class="text-xs text-gray-400">Home</span></button>
+      <button id="nav-salon" class="flex flex-col items-center"><i class="fa-solid fa-cut text-gray-400"></i><span class="text-xs text-gray-400">Salon</span></button>
+      <button id="nav-clothing" class="flex flex-col items-center"><i class="fa-solid fa-tshirt text-gray-400"></i><span class="text-xs text-gray-400">Clothing</span></button>
+      <button id="nav-cart" class="flex flex-col items-center"><i class="fa-solid fa-shopping-cart text-gray-400"></i><span class="text-xs text-gray-400">Cart</span></button>
+      <button id="nav-profile" class="flex flex-col items-center"><i class="fa-solid fa-user text-gray-400"></i><span class="text-xs text-gray-400">Profile</span></button>
+    </div>
+  </nav>
+
+  <script>
+    document.getElementById('back-btn').addEventListener('click',()=>{history.back()});
+    document.getElementById('nav-home').addEventListener('click',()=>{location.href='home.html'});
+    document.getElementById('nav-salon').addEventListener('click',()=>{location.href='salon.html'});
+    document.getElementById('nav-clothing').addEventListener('click',()=>{location.href='clothing.html'});
+    document.getElementById('nav-cart').addEventListener('click',()=>{location.href='cart.html'});
+    document.getElementById('nav-profile').addEventListener('click',()=>{location.href='profile.html'});
+  </script>
+</body></html>

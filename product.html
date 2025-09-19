@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamorous - Product</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script> window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+    <style>
+        ::-webkit-scrollbar { display: none; }
+        .playfair { font-family: 'Playfair Display', serif; }
+        .inter { font-family: 'Inter', sans-serif; }
+        .glow-rose { box-shadow: 0 0 20px rgba(233, 30, 99, 0.3); }
+        .glow-gold { box-shadow: 0 0 15px rgba(201, 162, 39, 0.2); }
+    </style>
+    <script>tailwind.config = {
+      theme: { extend: { colors: { charcoal:'#121212', gold:'#C9A227', roseMagenta:'#E91E63' } } }
+    };</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap">
+</head>
+<body class="bg-charcoal text-white inter">
+
+    <div id="header" class="fixed top-0 left-0 right-0 z-50 bg-transparent">
+        <div class="flex justify-between items-center p-4">
+            <button id="back-btn" class="w-10 h-10 rounded-full bg-black/30 backdrop-blur-sm flex items-center justify-center">
+                <i class="fa-solid fa-arrow-left text-white text-lg"></i>
+            </button>
+            <div class="flex gap-3">
+                <button class="w-10 h-10 rounded-full bg-black/30 backdrop-blur-sm flex items-center justify-center">
+                    <i class="fa-regular fa-heart text-white text-lg"></i>
+                </button>
+                <button id="header-cart" class="w-10 h-10 rounded-full bg-black/30 backdrop-blur-sm flex items-center justify-center relative">
+                    <i class="fa-solid fa-shopping-bag text-white text-lg"></i>
+                    <span class="absolute -top-1 -right-1 w-5 h-5 bg-roseMagenta rounded-full text-xs flex items-center justify-center text-white">2</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="product-carousel" class="relative h-[500px] overflow-hidden">
+        <div class="flex transition-transform duration-300 h-full">
+            <div class="min-w-full h-full">
+                <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/67d061ca7d-886bfdd9044f2a3785a9.png" alt="elegant black evening dress on model, luxury fashion photography, studio lighting">
+            </div>
+            <div class="min-w-full h-full">
+                <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/562d5eec46-4bf9a4655f3486bd7781.png" alt="black dress back view, luxury fashion detail, premium clothing">
+            </div>
+            <div class="min-w-full h-full">
+                <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/6e1f6e76c1-31c8a257c0ed618f002e.png" alt="black dress fabric texture close up, premium material detail">
+            </div>
+        </div>
+        <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex gap-2">
+            <div class="w-2 h-2 rounded-full bg-white"></div>
+            <div class="w-2 h-2 rounded-full bg-white/40"></div>
+            <div class="w-2 h-2 rounded-full bg-white/40"></div>
+        </div>
+    </div>
+
+    <div id="product-thumbnails" class="flex gap-2 p-4 overflow-x-auto">
+        <div class="min-w-[60px] h-[60px] rounded-lg overflow-hidden border-2 border-white">
+            <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/9569898de8-acc408a2479a9c9178da.png" alt="black dress thumbnail, fashion product image">
+        </div>
+        <div class="min-w-[60px] h-[60px] rounded-lg overflow-hidden border border-gray-600">
+            <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/a850b73f9f-7b470e0a70c1ae709db8.png" alt="black dress back thumbnail, fashion detail">
+        </div>
+        <div class="min-w-[60px] h-[60px] rounded-lg overflow-hidden border border-gray-600">
+            <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/b170065c84-a8dd19f066a19d8c2128.png" alt="dress fabric close up thumbnail">
+        </div>
+    </div>
+
+    <div id="product-details" class="px-4 pb-32">
+        <div id="product-info" class="mb-6">
+            <h1 class="playfair text-2xl font-semibold text-white mb-2">Midnight Elegance Dress</h1>
+            <div class="text-3xl font-bold text-gold mb-4">PKR 299.00</div>
+            
+            <div id="stock-status" class="mb-4">
+                <span class="text-green-400 text-sm font-medium flex items-center gap-2">
+                    <i class="fa-solid fa-circle text-xs"></i>
+                    In Stock - 8 items left
+                </span>
+            </div>
+        </div>
+
+        <div id="size-selector" class="mb-6">
+            <h3 class="text-white font-medium mb-3">Size</h3>
+            <div class="flex gap-3">
+                <button class="px-4 py-2 border border-gray-600 rounded-lg text-gray-300">S</button>
+                <button class="px-4 py-2 bg-roseMagenta text-white rounded-lg">M</button>
+                <button class="px-4 py-2 border border-gray-600 rounded-lg text-gray-300">L</button>
+                <button class="px-4 py-2 border border-gray-600 rounded-lg text-gray-300">XL</button>
+            </div>
+        </div>
+
+        <div id="color-selector" class="mb-6">
+            <h3 class="text-white font-medium mb-3">Color</h3>
+            <div class="flex gap-3">
+                <div class="w-8 h-8 rounded-full bg-black border-2 border-white"></div>
+                <div class="w-8 h-8 rounded-full bg-gray-800 border border-gray-600"></div>
+                <div class="w-8 h-8 rounded-full bg-blue-900 border border-gray-600"></div>
+                <div class="w-8 h-8 rounded-full bg-red-900 border border-gray-600"></div>
+            </div>
+        </div>
+
+        <div id="product-description" class="mb-6">
+            <h3 class="text-white font-medium mb-3">Description</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                Crafted from premium silk blend fabric, this elegant evening dress features a timeless silhouette perfect for special occasions. The dress offers a flattering fit with subtle stretch for comfort.
+            </p>
+            <div class="space-y-2 text-sm text-gray-400">
+                <div class="flex justify-between"><span>Fabric:</span><span>70% Silk, 30% Elastane</span></div>
+                <div class="flex justify-between"><span>Care:</span><span>Dry Clean Only</span></div>
+                <div class="flex justify-between"><span>Delivery:</span><span>2-3 Business Days</span></div>
+            </div>
+        </div>
+
+        <div id="product-tags" class="mb-6">
+            <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-gray-800 rounded-full text-xs text-gray-300">#Festive</span>
+                <span class="px-3 py-1 bg-gray-800 rounded-full text-xs text-gray-300">#New</span>
+                <span class="px-3 py-1 bg-gray-800 rounded-full text-xs text-gray-300">#Premium</span>
+                <span class="px-3 py-1 bg-gray-800 rounded-full text-xs text-gray-300">#Evening</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="cta-section" class="fixed bottom-16 left-0 right-0 bg-charcoal border-t border-gray-800 p-4">
+        <div class="flex items-center gap-4">
+            <div class="flex items-center bg-gray-800 rounded-lg">
+                <button class="w-10 h-10 flex items-center justify-center text-white"><i class="fa-solid fa-minus"></i></button>
+                <span class="px-4 text-white font-medium">1</span>
+                <button class="w-10 h-10 flex items-center justify-center text-white"><i class="fa-solid fa-plus"></i></button>
+            </div>
+            <button id="add-to-cart" class="flex-1 bg-roseMagenta text-white py-3 rounded-lg font-medium">
+                Add to Cart
+            </button>
+        </div>
+    </div>
+
+    <div id="bottom-navigation" class="fixed bottom-0 left-0 right-0 bg-charcoal border-t border-gray-800">
+        <div class="flex justify-around py-2">
+            <button id="nav-home" class="flex flex-col items-center py-2 px-4"><i class="fa-solid fa-home text-gray-400 text-lg mb-1"></i><span class="text-xs text-gray-400">Home</span></button>
+            <button id="nav-salon" class="flex flex-col items-center py-2 px-4"><i class="fa-solid fa-cut text-gray-400 text-lg mb-1"></i><span class="text-xs text-gray-400">Salon</span></button>
+            <button id="nav-clothing" class="flex flex-col items-center py-2 px-4"><i class="fa-solid fa-tshirt text-roseMagenta text-lg mb-1"></i><span class="text-xs text-roseMagenta">Clothing</span></button>
+            <button id="nav-cart" class="flex flex-col items-center py-2 px-4"><i class="fa-solid fa-shopping-cart text-gray-400 text-lg mb-1"></i><span class="text-xs text-gray-400">Cart</span></button>
+            <button id="nav-profile" class="flex flex-col items-center py-2 px-4"><i class="fa-solid fa-user text-gray-400 text-lg mb-1"></i><span class="text-xs text-gray-400">Profile</span></button>
+        </div>
+    </div>
+
+    <script>
+      document.getElementById('back-btn').addEventListener('click', () => { window.location.href = 'womens-pret.html'; });
+      document.getElementById('header-cart').addEventListener('click', () => { window.location.href = 'cart.html'; });
+      document.getElementById('add-to-cart').addEventListener('click', () => { window.location.href = 'cart.html'; });
+      document.getElementById('nav-home').addEventListener('click', () => { window.location.href = 'home.html'; });
+      document.getElementById('nav-salon').addEventListener('click', () => { window.location.href = 'salon.html'; });
+      document.getElementById('nav-clothing').addEventListener('click', () => { window.location.href = 'clothing.html'; });
+      document.getElementById('nav-cart').addEventListener('click', () => { window.location.href = 'cart.html'; });
+      document.getElementById('nav-profile').addEventListener('click', () => { alert('Profile coming soon'); });
+    </script>
+
+</body></html>
